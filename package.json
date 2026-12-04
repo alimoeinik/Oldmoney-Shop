@@ -1,0 +1,1 @@
+{"name":"papyon-import-shop","version":"0.1.0","private":true,"description":"Local PWA prototype for an assisted import shopping service","scripts":{"start":"node server.js"}}

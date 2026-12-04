@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f1ff" />
+  <meta name="description" content="از فروشگاه‌های محبوب انتخاب کن، هزینه را ببین و سفارشت را ثبت کن." />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <title>پاپیون | خرید از اون‌ور</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar"><a class="brand" href="#home"><span class="brand-mark">پ</span><span>پاپیون<small>خرید از اون‌ور</small></span></a><button class="profile" aria-label="حساب کاربری">☺</button></header>
+    <main id="home">
+      <section class="hero"><div class="hero-copy"><span class="eyebrow">یه خرید باحال، بی‌دردسر ✨</span><h1>چیزایی که دوست داری،<br><em>از اون‌ور می‌رسه!</em></h1><p>از فروشگاهت انتخاب کن؛ ما راه رسیدنش تا خونه‌تو پیدا می‌کنیم.</p><a class="button primary" href="#shop">بزن بریم خرید <span>←</span></a></div><div class="hero-art" aria-label="تصویر تزئینی خرید"><span class="spark s1">✦</span><span class="bag">🛍️</span><span class="spark s2">✧</span><span class="sticker">انتخاب<br>با توئه!</span></div></section>
+      <section class="shops" id="shop"><div class="section-heading"><div><span class="eyebrow">از کجا خرید کنیم؟</span><h2>فروشگاهتو انتخاب کن</h2></div><span class="swipe-hint">اسکرول کن ←</span></div><div class="shop-grid"><a href="https://www.shein.com/" target="_blank" rel="noreferrer" class="shop-card shein"><span class="shop-logo">SHEIN</span><span>مد و استایل روز</span><b>باز کردن فروشگاه ↗</b></a><a href="https://www.sheglam.com/" target="_blank" rel="noreferrer" class="shop-card glam"><span class="shop-logo">SHEGLAM</span><span>میکاپ و زیبایی</span><b>باز کردن فروشگاه ↗</b></a></div><p class="shop-note">فروشگاه در صفحهٔ جدا باز می‌شود. لینک محصول را کپی کن و اینجا در سبدت بچسبان.</p></section>
+      <section class="order-panel" id="basket"><div class="section-heading"><div><span class="eyebrow">سبد خرید تو</span><h2>محصولتو اضافه کن <span>🧺</span></h2></div></div><form id="product-form" class="product-form"><label class="field full">لینک محصول<input id="url" type="url" placeholder="https://www.shein.com/..." required /></label><label class="field">قیمت محصول به یوان (¥)<input id="yuan" type="number" min="0" step="0.01" placeholder="مثلاً 89" required /></label><label class="field">رنگ و سایز<input id="variant" placeholder="مثلاً مشکی، سایز M" required /></label><label class="field">تعداد<input id="quantity" type="number" min="1" value="1" required /></label><button class="button primary submit" type="submit">محاسبه و افزودن <span>＋</span></button></form><div id="items" class="items"><div class="empty">سبدت هنوز خالیه؛ اولین انتخابت رو اضافه کن! 🌈</div></div><div class="shipping"><h3>روش رسیدن بهت</h3><div id="shipping-options" class="shipping-options"></div></div><div class="totals"><span>جمع حدودی سفارش</span><strong id="total">۰ تومان</strong></div><p class="disclaimer">این مبلغ تخمینی است. بعد از بررسی موجودی و قیمت روز، مبلغ نهایی را در پنل سفارش می‌بینی.</p><button id="checkout" class="button dark" disabled>ثبت درخواست سفارش <span>←</span></button></section>
+      <section class="steps"><div><span>۱</span><b>انتخاب کن</b><small>از فروشگاه محبوبت</small></div><div><span>۲</span><b>قیمتو ببین</b><small>با روش ارسال دلخواهت</small></div><div><span>۳</span><b>منتظر تأیید بمون</b><small>بعد پرداخت، سفارش نهایی می‌شه</small></div></section>
+    </main><footer><span class="brand-mark">پ</span><span>پاپیون؛ انتخابای تو، یه قدم نزدیک‌تر 💜</span></footer>
+  </div><div id="toast" role="status" aria-live="polite"></div><script src="/app.js"></script>
+</body>
+</html>

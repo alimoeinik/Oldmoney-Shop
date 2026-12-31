@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+### Changed
+- Redesigned the storefront with a cobalt, lime and cream palette, a product collage hero, prominent shopping paths and responsive cards.
+- Updated the standalone preview with embedded product imagery.
+
 ## [0.1.0] - 2026-12-04
 ### Added
 - Initial Persian RTL PWA prototype with a mobile-first youth-oriented design.

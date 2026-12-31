@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Fix asset and service worker paths for GitHub Pages project sites.
+
 ## [Unreleased]
 ### Changed
 - Redesigned the storefront with a cobalt, lime and cream palette, a product collage hero, prominent shopping paths and responsive cards.
